@@ -1,6 +1,8 @@
 Asterisk 101 Book Project
 =========================
 
+**WARNING**: Content of this book may not be up to date. Go see the updated version in [Ngoprek repo](https://github.com/antonraharja/ngoprek) instead.
+
 Update **150805**
 
 This is a project of book writing. A companion materials for Asterisk 101 training.
